@@ -1,36 +1,64 @@
 # exam-prep-notes
 
-Free, original study notes and exam-prep walkthroughs, organized by topic. Written in plain Markdown so you can copy them into your own notes app or print them.
+Free, original study notes, cheat sheets and 10-question practice samples, organized by exam — plain Markdown you can copy into your notes app or print.
 
-> Independent study material. Not affiliated with or endorsed by any exam owner, certification body, or test publisher. All practice questions are original.
+> Independent study material by Namho Shin. Not affiliated with or endorsed by any exam owner, certification body, or test publisher. All practice questions are original.
 
-## Categories
+## Free $0+ trial samples — start here (10 questions each)
 
-### 1. IT & Cloud (`it-cloud/`)
-- [AWS Certified Cloud Practitioner (CLF-C02) — one-page cheat sheet (EN)](it-cloud/aws-clf-c02-cheatsheet-en.md)
-- [AWS CLF-C02 — Spickzettel (DE)](it-cloud/aws-clf-c02-cheatsheet-de.md)
-- [AWS CLF-C02 — chuleta (ES)](it-cloud/aws-clf-c02-cheatsheet-es.md)
-- [AWS CLF-C02 — aide-mémoire (FR)](it-cloud/aws-clf-c02-cheatsheet-fr.md)
-- [AWS CLF-C02 — 日本語チートシート (JA)](it-cloud/aws-clf-c02-cheatsheet-ja.md)
-- [ITパスポート試験 チートシート (JA)](it-cloud/it-passport-cheatsheet-ja.md)
+Try a full-format sample before you buy anything. Each link is a **$0+ / ¥0** 10-question sample (Pay What You Want on Gumroad, ¥0 on BOOTH):
+
+| Exam | Lang | Free sample |
+| --- | --- | --- |
+| AWS Certified Cloud Practitioner (CLF-C02) — 200 questions | EN | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/aws-clf-c02-practice-tests-2027-free-sample) |
+| AWS CLF-C02 Übungstests — 200 Prüfungsfragen | DE | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/aws-clf-c02-uebungstests-2027-free-sample) |
+| US Citizenship Civics Test 2027 — 100 official Q&A + drills | EN | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/us-citizenship-civics-test-2027-free-sample) |
+| ATI TEAS 7 Practice Tests 2027 — 100 questions | EN | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/teas-7-practice-tests-2027-free-sample) |
+| NCLEX-RN Practice Tests 2027 — 100 questions with rationales | EN | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/nclex-rn-practice-tests-2027-free-sample) |
+| GED Test Prep 2027 — 100 questions across all 4 subjects | EN | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/ged-test-prep-2027-free-sample) |
+| ITパスポート お試し10問 2027年版【無料】 | JA | [Get the free sample on BOOTH](https://noby-books.booth.pm/items/9560461) |
+| 日商簿記3級 お試し10問 2027年版【無料】 | JA | [Get the free sample on BOOTH](https://noby-books.booth.pm/items/9560482) |
+| 宅建 お試し10問 2027年版【無料】 | JA | [Get the free sample on BOOTH](https://noby-books.booth.pm/items/9560509) |
+
+Japanese full workbooks on BOOTH: [ITパスポート＋基本情報 科目A 2冊セット 2027年版（¥780）](https://noby-books.booth.pm/items/9559810) · [ITパスポート 頻出100問＋解説 2027年版（¥580）](https://noby-books.booth.pm/items/9547185) · [日商簿記3級 頻出100問＋丁寧な解説 2027年版（¥399）](https://noby-books.booth.pm/items/9560035) · [宅建士 基礎法令 一問一答 頻出100問＋解説 2027年版（¥399）](https://noby-books.booth.pm/items/9515493)
+
+English full workbooks ($3.99, PDF + EPUB): https://payhip.com/namhoshin
+
+## What is in this repository
+
+### 10-question samples (`samples/`)
+
+- [AWS Certified Cloud Practitioner (CLF-C02) Practice Tests 2027 — 200 Exam-Style Questions with Detailed Explanations](samples/aws-clf-c02-10-question-sample.md)
+- [AWS Certified Cloud Practitioner (CLF-C02) Übungstests 2027 — 200 Prüfungsfragen mit ausführlichen Erklärungen](samples/aws-clf-c02-10-fragen-leseprobe-de.md)
+- [US Citizenship Civics Test 2027 — 100 Official USCIS Questions & Answers + 100 Practice Drills with Explanations](samples/us-citizenship-civics-10-question-sample.md)
+- [ATI TEAS 7 Practice Tests 2027 — 100 Reading, Math, Science & English Questions with Detailed Answer Explanations](samples/teas-7-10-question-sample.md)
+- [NCLEX-RN Practice Tests 2027 — 100 Exam-Style Questions with Detailed Rationales](samples/nclex-rn-10-question-sample.md)
+- [GED Test Prep 2027 — 100 Math, RLA, Science & Social Studies Practice Questions with Detailed Explanations](samples/ged-2027-10-question-sample.md)
+- [ITパスポート 頻出100問＋解説 2027年版 — 令和9年度試験対応・一問一答で覚える頻出用語100](samples/it-passport-10-question-sample-ja.md)
+- [日商簿記3級 頻出100問＋丁寧な解説 2027年版 — 仕訳・帳簿・決算整理を一問一答で総点検](samples/boki-3-10-question-sample-ja.md)
+- [宅建士 基礎法令 一問一答 頻出100問＋解説 2027年版](samples/takken-10-question-sample-ja.md)
+
+### Cheat sheets (`it-cloud/`, `certs/`)
+
+- [ATI TEAS 7 — 60-Term Cheat Sheet (2027)](certs/teas-7-cheatsheet-en.md)
+- [NCLEX-RN — 60-Term Cheat Sheet (2027)](certs/nclex-rn-cheatsheet-en.md)
+- [GED Test Prep 2027 — 60-Term Cheat Sheet](certs/ged-2027-cheatsheet-en.md)
+- [AWS CLF-C02 — 60-Term Cheat Sheet (2027)](it-cloud/aws-clf-c02-60-term-cheatsheet-en.md)
+- [US Citizenship Civics Test — 100 Official Questions & Answers (2027)](certs/us-citizenship-civics-100-answers.md)
+- [基本情報技術者 科目A — 頻出60テーマ チートシート（2027年版）](it-cloud/fe-subject-a-cheatsheet-ja.md)
+- [日商簿記3級 — 頻出60テーマ チートシート（2027年版）](certs/boki-3-cheatsheet-ja.md)
+- [宅建士 基礎法令 — 頻出60テーマ チートシート（2027年版）](certs/takken-cheatsheet-ja.md)
+- [ITパスポート — 頻出60テーマ チートシート（2027年版）](it-cloud/it-passport-60-theme-cheatsheet-ja.md)
+- [ITパスポート試験 一問一答チートシート（2027年版）](it-cloud/it-passport-cheatsheet-ja.md)
+- [AWS CLF-C02 one-page cheat sheet (EN)](it-cloud/aws-clf-c02-cheatsheet-en.md) · [DE](it-cloud/aws-clf-c02-cheatsheet-de.md) · [ES](it-cloud/aws-clf-c02-cheatsheet-es.md) · [FR](it-cloud/aws-clf-c02-cheatsheet-fr.md) · [JA](it-cloud/aws-clf-c02-cheatsheet-ja.md)
 - [CLF-C02 practice question walkthrough: MFA requirements](it-cloud/aws-clf-c02-mfa-practice-question.md)
-
-### 2. Certs — Real Estate, Law, Medical (`certs/`)
-- [Real Estate Exam Math: housing expense ratio (28% of $6,000)](certs/real-estate-housing-expense-ratio.md)
-
-### 3. Reading, Language & Liberal Arts (`language-reading/`)
-- [Au revoir vs. À bientôt — French farewells explained](language-reading/french-farewells-au-revoir-vs-a-bientot.md)
-- [Statue of Liberty quiz question — answer and why](language-reading/statue-of-liberty-quiz-explained.md)
-
-### 4. Business & Productivity (`business-productivity/`)
-- [Excel absolute vs relative references ($A$1 vs A1) walkthrough](business-productivity/excel-absolute-vs-relative-references.md)
+- [Real estate exam math: housing expense ratio](certs/real-estate-housing-expense-ratio.md)
+- [Excel absolute vs relative references](business-productivity/excel-absolute-vs-relative-references.md)
+- [French farewells: au revoir vs à bientôt](language-reading/french-farewells-au-revoir-vs-a-bientot.md) · [Statue of Liberty quiz explained](language-reading/statue-of-liberty-quiz-explained.md)
 
 ### Study system (`study-system/`)
-A copy-paste 14-day, 100-question drill loop with an error log and score table:
-[EN](study-system/14-day-study-system-en.md) ·
-[DE](study-system/14-day-study-system-de.md) ·
-[ES](study-system/14-day-study-system-es.md) ·
-[FR](study-system/14-day-study-system-fr.md)
+
+A copy-paste 14-day, 100-question drill loop with an error log and score table: [EN](study-system/14-day-study-system-en.md) · [DE](study-system/14-day-study-system-de.md) · [ES](study-system/14-day-study-system-es.md) · [FR](study-system/14-day-study-system-fr.md)
 
 ## How to use these notes
 
@@ -38,12 +66,6 @@ A copy-paste 14-day, 100-question drill loop with an error log and score table:
 2. Work through one practice question at a time and explain *why* each wrong answer is wrong.
 3. Log every miss as GAP / DISCRIMINATION / READING / GUESS (see `study-system/`).
 4. Review only the one-line rules you wrote for yesterday's misses.
-
-## More practice (optional)
-
-If you want full practice sets with explanations, the workbooks are on Payhip ($3.99, about the price of a slice of bread): https://payhip.com/namhoshin — and there is a free $0 8-page sample pack on Gumroad: https://shinnam.gumroad.com/l/2027-free-sample-pack
-
-I also wrote *The Zero-Dollar AI Playbook* (25 documented cases of income built with free AI tools, $39): https://payhip.com/b/5wRB6
 
 ## License
 
