@@ -18,6 +18,7 @@ Try a full-format sample before you buy anything. Each link is a **$0+ / ¥0** 1
 | GED Test Prep 2027 — 100 questions across all 4 subjects | EN | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/ged-test-prep-2027-free-sample) |
 | CompTIA Security+ (SY0-701) — 200 questions | EN | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/comptia-sec-plus-practice-tests-2027-free-sample) |
 | PMP Exam Prep 2027 — 100 People, Process & Business Environment questions | EN | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/pmp-exam-prep-2027-free-sample) |
+| AWS Certified Solutions Architect – Associate (SAA-C03) — 100 questions | EN | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/aws-saa-c03-practice-tests-2027-free-sample) |
 | 宅建士 基礎法令 お試し10問 2027年版【無料】 | JA | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/takken-kiso-horei-2027-free-sample) |
 | ITパスポート お試し10問 2027年版【無料】 | JA | [Get the free sample on BOOTH](https://noby-books.booth.pm/items/9560461) |
 | 日商簿記3級 お試し10問 2027年版【無料】 | JA | [Get the free sample on BOOTH](https://noby-books.booth.pm/items/9560482) |
@@ -40,6 +41,7 @@ English full workbooks ($3.99, PDF + EPUB): https://payhip.com/namhoshin
 - [CompTIA Security+ (SY0-701) Practice Tests 2027 — 200 Exam-Style Questions with Detailed Explanations](samples/comptia-sec-plus.md)
 - [PMP Exam Prep 2027 — 100 People, Process & Business Environment Questions with Detailed Explanations](samples/pmp-exam.md)
 - [Digital SAT Complete 2027 — Math + Reading & Writing, Free 10-Question Sample](samples/digital-sat.md)
+- [AWS Certified Solutions Architect – Associate (SAA-C03) Practice Tests 2027 — 100 Exam-Style Questions with Detailed Explanations](samples/aws-saa-c03.md)
 - [ITパスポート 頻出100問＋解説 2027年版 — 令和9年度試験対応・一問一答で覚える頻出用語100](samples/it-passport-10-question-sample-ja.md)
 - [日商簿記3級 頻出100問＋丁寧な解説 2027年版 — 仕訳・帳簿・決算整理を一問一答で総点検](samples/boki-3-10-question-sample-ja.md)
 - [宅建士 基礎法令 一問一答 頻出100問＋解説 2027年版](samples/takken-10-question-sample-ja.md)
