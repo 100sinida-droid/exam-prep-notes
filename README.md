@@ -38,6 +38,8 @@ Try a full-format sample before you buy anything. Each link is a free 10-questio
 | CompTIA Project+ (PK0-005) — 100 questions | EN | [Read the free 10-question sample on GitHub](samples/comptia-project-plus-100.md) |
 | ISACA CISM (Certified Information Security Manager) — 100 questions | EN | [Read the free 10-question sample on GitHub](samples/cism-exam-100.md) |
 | Microsoft Azure Data Fundamentals (DP-900) — 100 questions | EN | [Read the free 10-question sample on GitHub](samples/microsoft-dp-900-100.md) |
+| Microsoft Power Platform Fundamentals (PL-900) — 100 questions | EN | [Read the free 10-question sample on GitHub](samples/microsoft-pl-900-100.md) |
+| Medical Coding (CPC) Practice Tests — 100 questions | EN | [Read the free 10-question sample on GitHub](samples/medical-billing-cpc.md) |
 
 Japanese full workbooks on BOOTH: [ITパスポート＋基本情報 科目A 2冊セット 2027年版（¥780）](https://noby-books.booth.pm/items/9559810) · [ITパスポート 頻出100問＋解説 2027年版（¥580）](https://noby-books.booth.pm/items/9547185) · [日商簿記3級 頻出100問＋丁寧な解説 2027年版（¥399）](https://noby-books.booth.pm/items/9560035) · [宅建士 基礎法令 一問一答 頻出100問＋解説 2027年版（¥399）](https://noby-books.booth.pm/items/9515493)
 
@@ -78,6 +80,8 @@ English full workbooks ($3.99, PDF + EPUB): https://payhip.com/namhoshin
 - [The Project Coordinator: 100 Questions on Project Initiation, Planning, Execution, Change Control and Closure (PK0-005) — Free 10-Question Sample 2027](samples/comptia-project-plus-100.md)
 - [The Security Manager: 100 Questions on Information Security Governance, Risk and Incident Management (CISM) — Free 10-Question Sample 2027](samples/cism-exam-100.md)
 - [The Azure Data Fundamentals: 100 Questions on Core Data Concepts, Relational, Non-Relational and Analytics Workloads on Azure (DP-900) — Free 10-Question Sample 2027](samples/microsoft-dp-900-100.md)
+- [The Power Platform Fundamental: 100 Questions on Power Apps, Power Automate, Power BI, Copilot Studio and Dataverse (PL-900) — Free 10-Question Sample 2027](samples/microsoft-pl-900-100.md)
+- [Medical Coding (CPC) Practice Tests: 100 Exam-Style Questions & Explanations — Free 10-Question Sample 2027](samples/medical-billing-cpc.md)
 
 ### Cheat sheets (`it-cloud/`, `certs/`)
 
@@ -107,6 +111,8 @@ English full workbooks ($3.99, PDF + EPUB): https://payhip.com/namhoshin
 - [CompTIA Project+ (PK0-005) — 30-Fact Cheat Sheet (2027)](certs/comptia-project-plus-100-cheatsheet-en.md)
 - [ISACA CISM — 30-Fact Cheat Sheet (2027)](certs/cism-exam-100-cheatsheet-en.md)
 - [Microsoft Azure Data Fundamentals (DP-900) — 30-Fact Cheat Sheet (2027)](certs/microsoft-dp-900-100-cheatsheet-en.md)
+- [Microsoft Power Platform Fundamentals (PL-900) — 30-Fact Cheat Sheet (2027)](certs/microsoft-pl-900-100-cheatsheet-en.md)
+- [Medical Coding (CPC) — 30-Fact Cheat Sheet (2027)](certs/medical-billing-cpc-cheatsheet-en.md)
 - [Excel absolute vs relative references](business-productivity/excel-absolute-vs-relative-references.md)
 - [French farewells: au revoir vs à bientôt](language-reading/french-farewells-au-revoir-vs-a-bientot.md) · [Statue of Liberty quiz explained](language-reading/statue-of-liberty-quiz-explained.md)
 
