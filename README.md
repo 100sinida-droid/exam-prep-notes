@@ -28,6 +28,8 @@ Try a full-format sample before you buy anything. Each link is a free 10-questio
 | US Customs Broker Exam — 100 questions | EN | [Read the free 10-question sample on GitHub](samples/customs-broker-exam.md) |
 | NMLS SAFE MLO Exam — 100 questions | EN | [Read the free 10-question sample on GitHub](samples/nmls-safe.md) |
 | CPA REG (Regulation) — 100 questions | EN | [Read the free 10-question sample on GitHub](samples/cpa-reg.md) |
+| ACFE CFE Exam (Certified Fraud Examiner) — 100 questions | EN | [Read the free 10-question sample on GitHub](samples/cfe-exam-100.md) |
+| CompTIA Cloud+ (CV0-004) — 100 questions | EN | [Read the free 10-question sample on GitHub](samples/comptia-cloud-plus.md) |
 
 Japanese full workbooks on BOOTH: [ITパスポート＋基本情報 科目A 2冊セット 2027年版（¥780）](https://noby-books.booth.pm/items/9559810) · [ITパスポート 頻出100問＋解説 2027年版（¥580）](https://noby-books.booth.pm/items/9547185) · [日商簿記3級 頻出100問＋丁寧な解説 2027年版（¥399）](https://noby-books.booth.pm/items/9560035) · [宅建士 基礎法令 一問一答 頻出100問＋解説 2027年版（¥399）](https://noby-books.booth.pm/items/9515493)
 
@@ -58,6 +60,8 @@ English full workbooks ($3.99, PDF + EPUB): https://payhip.com/namhoshin
 - [US Customs Broker Exam Practice Questions 2027 — 100 Classification, Valuation, Entry & Trade Law Questions](samples/customs-broker-exam.md)
 - [NMLS SAFE MLO Exam Practice Tests 2027 — 100 Mortgage Loan Originator Questions & Explanations](samples/nmls-safe.md)
 - [CPA REG Practice Questions 2027 — 100 Regulation Questions & Explanations](samples/cpa-reg.md)
+- [The Fraud Examiner: 100 Questions on Fraud Schemes, Investigation, Law and Prevention (ACFE CFE Exam) — Free 10-Question Sample 2027](samples/cfe-exam-100.md)
+- [CompTIA Cloud+ (CV0-004) Practice Tests 2027 — 100 Exam-Style Questions & Explanations — Free 10-Question Sample](samples/comptia-cloud-plus.md)
 
 ### Cheat sheets (`it-cloud/`, `certs/`)
 
@@ -79,6 +83,8 @@ English full workbooks ($3.99, PDF + EPUB): https://payhip.com/namhoshin
 - [US Customs Broker Exam — 30-Fact Cheat Sheet (2027)](certs/customs-broker-exam-cheatsheet-en.md)
 - [NMLS SAFE MLO Exam — 30-Fact Cheat Sheet (2027)](certs/nmls-safe-cheatsheet-en.md)
 - [CPA REG (Regulation) — 30-Fact Cheat Sheet (2027)](certs/cpa-reg-cheatsheet-en.md)
+- [ACFE CFE Exam — 30-Fact Cheat Sheet (2027)](certs/cfe-exam-100-cheatsheet-en.md)
+- [CompTIA Cloud+ (CV0-004) — 30-Fact Cheat Sheet (2027)](certs/comptia-cloud-plus-cheatsheet-en.md)
 - [Excel absolute vs relative references](business-productivity/excel-absolute-vs-relative-references.md)
 - [French farewells: au revoir vs à bientôt](language-reading/french-farewells-au-revoir-vs-a-bientot.md) · [Statue of Liberty quiz explained](language-reading/statue-of-liberty-quiz-explained.md)
 
