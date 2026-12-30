@@ -7,7 +7,7 @@
 | # | Topic | What to remember |
 | --- | --- | --- |
 | 1 | RESPA Section 8 — referral fees | No person may give or accept anything of value for the referral of settlement service business; paying a real estate agent for steering a client to a title company is a classic prohibited kickback. |
-| 2 | RESPA permitted charges | A bona fide discount under Section 8(c)(3) and a separate fee for a service actually performed are allowed (if not disguised kickbacks); disclosing fees on the Closing Disclosure is a TRID duty, not a RESPA violation. |
+| 2 | RESPA permitted charges | A bona fide discount based on a lender's program and a separate fee for a service actually performed are allowed (if not disguised kickbacks); disclosing fees on the Closing Disclosure is a TRID duty, not a RESPA violation. |
 | 3 | Loan Estimate timing (TRID) | Deliver or mail the Loan Estimate within 3 business days of receiving a complete mortgage loan application. |
 | 4 | Closing Disclosure timing (TRID) | The consumer must receive the final Closing Disclosure at least 3 business days before consummation. |
 | 5 | ECOA protected bases | A creditor may not discriminate on race, color, religion, national origin, sex, marital status, age, or receipt of public assistance. Income, employment, credit history and DTI are legitimate underwriting factors. |
@@ -17,7 +17,7 @@
 | 9 | GLBA privacy rule | Consumers have the right to opt out of sharing their nonpublic personal information with nonaffiliated third parties, and must receive a clear privacy notice. |
 | 10 | GLBA Safeguards Rule | A financial institution must maintain a written information security program with administrative, technical and physical safeguards. |
 | 11 | CFPB role | The CFPB supervises and enforces federal consumer financial laws (TILA, RESPA, ECOA) for mortgage lenders; it does not set maximum rates or approve loans. |
-| 12 | CFPB complaint response | A covered institution must respond to a written consumer complaint within 30 calendar days of receipt. |
+| 12 | Fair Housing enforcement | HUD is the primary federal agency that investigates housing discrimination complaints and enforces the Fair Housing Act. |
 | 13 | FHA mortgage insurance | FHA mortgage insurance protects the lender against loss if the borrower defaults; it does not insure the property's condition or the title. |
 | 14 | APR | The annual percentage rate is the annualized cost of credit: the note rate plus certain fees and costs such as discount points. |
 | 15 | Appraisal under Regulation B | Retain any appraisal for at least 5 years from the application date and make it available to the applicant on request. |
