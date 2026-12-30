@@ -19,6 +19,8 @@ Try a full-format sample before you buy anything. Each link is a free 10-questio
 | CompTIA Security+ (SY0-701) — 200 questions | EN | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/comptia-sec-plus-practice-tests-2027-free-sample) |
 | PMP Exam Prep 2027 — 100 People, Process & Business Environment questions | EN | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/pmp-exam-prep-2027-free-sample) |
 | AWS Certified Solutions Architect – Associate (SAA-C03) — 100 questions | EN | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/aws-saa-c03-practice-tests-2027-free-sample) |
+| Microsoft Azure Fundamentals (AZ-900) — 100 questions | EN | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/azure-az-900-practice-tests-2027-free-sample) |
+| CISSP — 100 questions across all 8 domains | EN | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/cissp-practice-tests-2027-free-sample) |
 | 宅建士 基礎法令 お試し10問 2027年版【無料】 | JA | [Get the free sample on Gumroad](https://shinnam.gumroad.com/l/takken-kiso-horei-2027-free-sample) |
 | ITパスポート お試し10問 2027年版【無料】 | JA | [Get the free sample on BOOTH](https://noby-books.booth.pm/items/9560461) |
 | 日商簿記3級 お試し10問 2027年版【無料】 | JA | [Get the free sample on BOOTH](https://noby-books.booth.pm/items/9560482) |
@@ -49,6 +51,8 @@ English full workbooks ($3.99, PDF + EPUB): https://payhip.com/namhoshin
 - [PMP Exam Prep 2027 — 100 People, Process & Business Environment Questions with Detailed Explanations](samples/pmp-exam.md)
 - [Digital SAT Complete 2027 — Math + Reading & Writing, Free 10-Question Sample](samples/digital-sat.md)
 - [AWS Certified Solutions Architect – Associate (SAA-C03) Practice Tests 2027 — 100 Exam-Style Questions with Detailed Explanations](samples/aws-saa-c03.md)
+- [Microsoft Azure Fundamentals (AZ-900) Practice Tests 2027 — 100 Exam-Style Questions with Detailed Explanations](samples/azure-az-900.md)
+- [CISSP Practice Tests 2027 — 100 Exam-Style Questions Across All 8 Domains with Detailed Explanations](samples/cissp-exam.md)
 - [FINRA SIE Practice Tests 2027 — 100 Securities Industry Essentials Questions with Detailed Explanations](samples/finra-sie.md)
 - [Police Officer Exam Practice Tests 2027 — 100 Reading, Grammar, Math, Memory & Situational Judgment Questions with Detailed Explanations](samples/police-officer-exam.md)
 - [CompTIA A+ Core 1 (220-1201) Practice Tests 2027 — 100 Exam-Style Questions with Detailed Explanations](samples/comptia-a-plus-core1.md)
